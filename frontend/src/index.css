@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap');
+:root {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  color-scheme: light dark;
+}
+
+/* ESTO ES CRUCIAL PARA QUITAR ESPACIOS INVISIBLES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, #root {
+  width: 100%;
+  min-height: 100vh;
+  /* Si aquí dice 'display: flex', BÓRRALO */
+}
